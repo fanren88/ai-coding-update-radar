@@ -3,7 +3,7 @@
     "slug": "codex",
     "status": "degraded",
     "lastSuccessAt": "2026-10-24T04:58:18.114Z",
-    "consecutiveErrors": 123,
+    "consecutiveErrors": 124,
     "etag": "W/\"ff3f1bd163de5f8081a1ac951f3c3fc8\"",
     "lastContentHash": "1b337aa7c9b6df83718542da4f6743bdb94b30551a2771a80ee1830c0f4a5de2",
     "lastError": "body_too_large"
@@ -11,10 +11,10 @@
   {
     "slug": "claude-code",
     "status": "healthy",
-    "lastSuccessAt": "2026-12-01T03:04:48.976Z",
+    "lastSuccessAt": "2026-12-01T23:04:46.606Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"06bb98e2ef97a47c8bc06bf76dc3d8c0a4875ca0c747a57bba3afcc450285df8\"",
-    "lastContentHash": "ae04c01b9a4b45c87b62527ef73ec7602b61d04d590277a4b3c8253598436402",
+    "etag": "W/\"775da345f96f937edd7ce84fb45aa047fdd71500bca438e2bd141fa5241b1774\"",
+    "lastContentHash": "1790e1d9492f159973ee677fde5f4f73c866ef4dbd74f1aa2feffcf71e69f88c",
     "lastError": null
   },
   {
@@ -28,29 +28,29 @@
   },
   {
     "slug": "github-copilot",
-    "status": "healthy",
+    "status": "degraded",
     "lastSuccessAt": "2026-12-01T03:04:50.708Z",
-    "consecutiveErrors": 0,
+    "consecutiveErrors": 1,
     "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
     "lastContentHash": "a553fb7a6c45f62ebe3da7ecfb7b9822b707545c2f161c2138b8958492c4fa6c",
-    "lastError": null
+    "lastError": "host_not_allowed"
   },
   {
     "slug": "gemini-cli",
     "status": "healthy",
-    "lastSuccessAt": "2026-12-01T03:04:51.223Z",
+    "lastSuccessAt": "2026-12-01T23:04:47.463Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"9946b10ff915a952bbb00690cc37b5d45dfd3e57b226f88b11c630e18caca5ef\"",
-    "lastContentHash": "5d81c853687af84a3e0a8668a87a7351f3f7e2e34207278b881e7e37b76fe05d",
+    "etag": "W/\"b27e8200b45def405b969a182ad8eb86c8c47748d58a7f769f04c56019d9ffb2\"",
+    "lastContentHash": "bdc94160635ad17ef8669318991fb624fa7d74c00fd7f2e1a674c0138cfbad06",
     "lastError": null
   },
   {
     "slug": "workbuddy",
     "status": "healthy",
-    "lastSuccessAt": "2026-12-01T03:04:52.940Z",
+    "lastSuccessAt": "2026-12-01T23:04:49.398Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"6b0e332e-30836\"",
-    "lastContentHash": "acd425049df60976119211297ac641480ed4dfdc91d37d02463bed6052787f61",
+    "etag": "W/\"6b0ef011-31277\"",
+    "lastContentHash": "3b373142ae7a2414620e6e49f405b33799123c97094ce27237a11e689f4ac36a",
     "lastError": null
   }
 ]
