@@ -3,7 +3,7 @@
     "slug": "codex",
     "status": "degraded",
     "lastSuccessAt": "2026-10-24T04:58:18.114Z",
-    "consecutiveErrors": 122,
+    "consecutiveErrors": 123,
     "etag": "W/\"ff3f1bd163de5f8081a1ac951f3c3fc8\"",
     "lastContentHash": "1b337aa7c9b6df83718542da4f6743bdb94b30551a2771a80ee1830c0f4a5de2",
     "lastError": "body_too_large"
@@ -11,46 +11,46 @@
   {
     "slug": "claude-code",
     "status": "healthy",
-    "lastSuccessAt": "2026-11-25T02:45:48.787Z",
+    "lastSuccessAt": "2026-12-01T03:04:48.976Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"2190a1a27022ae5d2f1e18d27bf137348b3156df86f5077fd2dab286faf3c2fa\"",
-    "lastContentHash": "99e6aed1dab7426b05a0432609d4e25742b160c40eb9ea9387d63d1be0134ba3",
+    "etag": "W/\"06bb98e2ef97a47c8bc06bf76dc3d8c0a4875ca0c747a57bba3afcc450285df8\"",
+    "lastContentHash": "ae04c01b9a4b45c87b62527ef73ec7602b61d04d590277a4b3c8253598436402",
     "lastError": null
   },
   {
     "slug": "cursor",
     "status": "healthy",
-    "lastSuccessAt": "2026-11-06T19:40:15.621Z",
+    "lastSuccessAt": "2026-12-01T03:04:50.509Z",
     "consecutiveErrors": 0,
     "etag": null,
-    "lastContentHash": "ba0fd2fa4c41cb72814d29d1f3ac49e7ad6db73c5e24dfef8ef4a2e83a627364",
+    "lastContentHash": "29ca15b8e68e668abad8433f898dab6a6145f85c47ec81fd57811a802421529a",
     "lastError": null
   },
   {
     "slug": "github-copilot",
     "status": "healthy",
-    "lastSuccessAt": "2026-11-26T00:38:45.343Z",
+    "lastSuccessAt": "2026-12-01T03:04:50.708Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"4be869134215f375cc5cdb38b1431f09\"",
-    "lastContentHash": "411fcee4217b1253f6eac9e924911f3222f402826bbf21a1fffda756e689ee20",
+    "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
+    "lastContentHash": "a553fb7a6c45f62ebe3da7ecfb7b9822b707545c2f161c2138b8958492c4fa6c",
     "lastError": null
   },
   {
     "slug": "gemini-cli",
     "status": "healthy",
-    "lastSuccessAt": "2026-11-24T04:57:33.141Z",
+    "lastSuccessAt": "2026-12-01T03:04:51.223Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"010ab9fe4b141016314f41403ebac8545ef25545abd014cf80392ba71b2004c3\"",
-    "lastContentHash": "6c4cdf42dde137bc931133efd6cfe476df18a84d5b81a71d4ca7b3998a0dc2f7",
+    "etag": "W/\"9946b10ff915a952bbb00690cc37b5d45dfd3e57b226f88b11c630e18caca5ef\"",
+    "lastContentHash": "5d81c853687af84a3e0a8668a87a7351f3f7e2e34207278b881e7e37b76fe05d",
     "lastError": null
   },
   {
     "slug": "workbuddy",
     "status": "healthy",
-    "lastSuccessAt": "2026-11-28T17:10:19.164Z",
+    "lastSuccessAt": "2026-12-01T03:04:52.940Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"6b0aef3c-30932\"",
-    "lastContentHash": "2867e5f5c30b3ce69b91b5b74ebeb73a88028c1ce9ec2c9d8d6c74b154d24066",
+    "etag": "W/\"6b0e332e-30836\"",
+    "lastContentHash": "acd425049df60976119211297ac641480ed4dfdc91d37d02463bed6052787f61",
     "lastError": null
   }
 ]
