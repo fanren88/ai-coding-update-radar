@@ -3,7 +3,7 @@
     "slug": "codex",
     "status": "degraded",
     "lastSuccessAt": "2026-10-24T04:58:18.114Z",
-    "consecutiveErrors": 126,
+    "consecutiveErrors": 127,
     "etag": "W/\"ff3f1bd163de5f8081a1ac951f3c3fc8\"",
     "lastContentHash": "1b337aa7c9b6df83718542da4f6743bdb94b30551a2771a80ee1830c0f4a5de2",
     "lastError": "body_too_large"
@@ -30,7 +30,7 @@
     "slug": "github-copilot",
     "status": "degraded",
     "lastSuccessAt": "2026-12-01T03:04:50.708Z",
-    "consecutiveErrors": 3,
+    "consecutiveErrors": 4,
     "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
     "lastContentHash": "a553fb7a6c45f62ebe3da7ecfb7b9822b707545c2f161c2138b8958492c4fa6c",
     "lastError": "host_not_allowed"
@@ -38,19 +38,19 @@
   {
     "slug": "gemini-cli",
     "status": "healthy",
-    "lastSuccessAt": "2026-12-03T21:46:36.787Z",
+    "lastSuccessAt": "2026-12-04T11:14:19.216Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"1df4654bddbc121389e29942a2259eb3fabda4faf04bc03e87117b80ef888ce8\"",
-    "lastContentHash": "edb29857f46c43974b0b1e8945719679b54d2607f9f5a1e70467cd30518dd545",
+    "etag": "W/\"a3a9458b73eb43b0c5f8bb6dcb7096a46f9b14e4a50b01c2191ffb4fbc2d51e1\"",
+    "lastContentHash": "bf981470234a93623819a0ad1b6f4c4f96816b342aa70075aed4eb2838d0992c",
     "lastError": null
   },
   {
     "slug": "workbuddy",
     "status": "healthy",
-    "lastSuccessAt": "2026-12-02T21:59:32.133Z",
+    "lastSuccessAt": "2026-12-04T11:14:20.690Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"6b1021d7-31089\"",
-    "lastContentHash": "ff452cc4de663267d3f63a774d5d1f50343818efe025b41a2f1f5154a90b6774",
+    "etag": "W/\"6b128deb-317be\"",
+    "lastContentHash": "dd79a786b99a1fcb3e4e68b978aa51540207685d1a034f77d9d8288583c0456b",
     "lastError": null
   }
 ]
