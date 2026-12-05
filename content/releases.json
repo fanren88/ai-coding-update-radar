@@ -1,5 +1,20 @@
 [
   {
+    "id": "gemini-cli-fc962bf617bb2231",
+    "sourceSlug": "gemini-cli",
+    "externalId": "469914402",
+    "version": "v0.73.0-nightly.20261205.g8ba1fdb29",
+    "channel": "preview",
+    "publishedAt": "2026-12-05T01:19:21.000Z",
+    "collectedAt": "2026-12-05T03:48:10.073Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
+    "title": "Release v0.73.0-nightly.20261205.g8ba1fdb29",
+    "body": "## What's Changed\n* refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601\n* chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29",
+    "sourceLanguage": "en",
+    "contentHash": "177c35821696817905c15c7cfdf4d1d61077a7127f68291ebbcc42397c3443f2",
+    "sourceTopics": []
+  },
+  {
     "id": "claude-code-6b5323aaea829e3b",
     "sourceSlug": "claude-code",
     "externalId": "2.1.337",
