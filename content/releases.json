@@ -1,5 +1,20 @@
 [
   {
+    "id": "gemini-cli-e63244dae5d5f637",
+    "sourceSlug": "gemini-cli",
+    "externalId": "472047545",
+    "version": "v0.72.1",
+    "channel": "stable",
+    "publishedAt": "2026-12-07T09:17:40.000Z",
+    "collectedAt": "2026-12-07T16:08:35.679Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+    "title": "Release v0.72.1",
+    "body": "## What's Changed\n* fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30593\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0...v0.72.1",
+    "sourceLanguage": "en",
+    "contentHash": "2c0f1b05389a784aa834af70c0794b18e8f1ef9bdd712700b95bc32a60b25dd2",
+    "sourceTopics": []
+  },
+  {
     "id": "gemini-cli-46a5b555cd73aba1",
     "sourceSlug": "gemini-cli",
     "externalId": "471690993",

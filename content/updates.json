@@ -1,5 +1,26 @@
 [
   {
+    "id": "gemini-cli-e63244dae5d5f637-aadcfb5925029d4b",
+    "releaseId": "gemini-cli-e63244dae5d5f637",
+    "toolSlug": "gemini-cli",
+    "toolName": "Gemini CLI",
+    "title": "Release v0.72.1",
+    "what": "官方发布了「Release v0.72.1」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Gemini CLI 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "stable",
+    "version": "v0.72.1",
+    "publishedAt": "2026-12-07T09:17:40.000Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+    "evidence": "## What's Changed\n* fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30593\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0...v0.72.1",
+    "generatedBy": "fallback",
+    "sourceTopics": []
+  },
+  {
     "id": "gemini-cli-46a5b555cd73aba1-4248e05d814b716f",
     "releaseId": "gemini-cli-46a5b555cd73aba1",
     "toolSlug": "gemini-cli",

@@ -3,7 +3,7 @@
     "slug": "codex",
     "status": "degraded",
     "lastSuccessAt": "2026-10-24T04:58:18.114Z",
-    "consecutiveErrors": 135,
+    "consecutiveErrors": 136,
     "etag": "W/\"ff3f1bd163de5f8081a1ac951f3c3fc8\"",
     "lastContentHash": "1b337aa7c9b6df83718542da4f6743bdb94b30551a2771a80ee1830c0f4a5de2",
     "lastError": "body_too_large"
@@ -30,7 +30,7 @@
     "slug": "github-copilot",
     "status": "degraded",
     "lastSuccessAt": "2026-12-01T03:04:50.708Z",
-    "consecutiveErrors": 12,
+    "consecutiveErrors": 13,
     "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
     "lastContentHash": "a553fb7a6c45f62ebe3da7ecfb7b9822b707545c2f161c2138b8958492c4fa6c",
     "lastError": "host_not_allowed"
@@ -38,10 +38,10 @@
   {
     "slug": "gemini-cli",
     "status": "healthy",
-    "lastSuccessAt": "2026-12-07T03:47:03.429Z",
+    "lastSuccessAt": "2026-12-07T16:08:35.679Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"545fccb37208a3d9cae23e1159c8cd1a555d99cdbf68791c5b72b47dfd222458\"",
-    "lastContentHash": "d8eed1238c9580b067d639d1c1c202bccc36ae566a00ac0ad2f18e28c4c01928",
+    "etag": "W/\"43615b5df89b994b410d68b738789c8404c34df83582fbd0c58a58a45e8e75f3\"",
+    "lastContentHash": "aa643363e8c5fb0ab3d709b0e5320607bed5a1ad03dafff1594198cc4450bc98",
     "lastError": null
   },
   {
