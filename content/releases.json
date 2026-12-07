@@ -1,5 +1,35 @@
 [
   {
+    "id": "gemini-cli-46a5b555cd73aba1",
+    "sourceSlug": "gemini-cli",
+    "externalId": "471690993",
+    "version": "v0.73.0-nightly.20261207.g8ba1fdb29",
+    "channel": "preview",
+    "publishedAt": "2026-12-07T01:17:52.000Z",
+    "collectedAt": "2026-12-07T03:47:03.429Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29",
+    "title": "Release v0.73.0-nightly.20261207.g8ba1fdb29",
+    "body": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.20261207.g8ba1fdb29",
+    "sourceLanguage": "en",
+    "contentHash": "13d9da1300fe4f3c129b4fab16df2e33b8b9c6c11dad22b9f7993d6292156b2e",
+    "sourceTopics": []
+  },
+  {
+    "id": "cursor-a0cb319de246d08b",
+    "sourceSlug": "cursor",
+    "externalId": "/changelog/multiplayer-slack",
+    "version": null,
+    "channel": "unknown",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "collectedAt": "2026-12-07T03:47:02.909Z",
+    "sourceUrl": "https://cursor.com/changelog/multiplayer-slack",
+    "title": "Multiplayer Agents Everywhere you Work",
+    "body": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention @Build in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works. Across shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under team-owned service accounts and use each user's auth, attribution, and billing for the work. Personal credentials and resources are not exposed, allowing safe multiplayer steering by default. #Faster, cleaner collaboration Working with Grok Build in Slack and other shared surfaces is now purpose-built for multiplayer collaboration. Multiplayer steering: Teammates can add context or steer a running agent in the thread instead of interrupting it. Instant replies and live progress: @Build confirms what it's working on right away and posts live status updates as it goes. Concise replies and better channel etiquette: Responses are shorter and easier to parse. Agents only wake on relevant messages. In-thread permissions: When an agent needs clarification or permission, it asks the right person in the thread for auth or guidance while notifying the channel what it's waiting on. Agents resume when they get an appropriate answer or permissions. #Running as team-owned service accounts Agents started on shared surfaces run under a team-owned service account rather than the creator's account, so personal secrets, files, and other resources never attach onto the cloud agent VM. This allows for safe, secure multiplayer steering by default. Note that Automation and API service accounts still run on their own using the team credentials and MCP connections configured for that service account. #Per-user auth, attribution, and billing Agents run as the teammate who is steering their work, not the person who initially started the agent. Agents use the steering individual's auth, route approval prompts privately to them, open pull requests and credit commits under their name, and bill usage to them. Teammates can view or steer an agent only if they belong to the same Cursor team and have their own access to its repository. #Behavior changes to keep in mind Check that shared follow-ups are turned on under Team Followups in Cloud Agents settings, or ask a team admin to enable them. Multiplayer agents no longer load personal secrets, personal files, or personal skills. Move any workflow that depends on them to team-level or environment-level configuration. Agents fall back to running under a personal account when launched on a personal self-hosted machine, a personal environment, or in a team that restricts Cloud Agent access to individual users. #Get started Mention @Build in a channel or thread to try it out, or review your settings in the Cloud Agents dashboard. Learn more in the Cloud Agents docs, Slack integration docs, and Team Followups settings docs.",
+    "sourceLanguage": "en",
+    "contentHash": "2f77c631bfeb8f97499464d32af6cec7307550b3a425814a78cf73c957ba46e3",
+    "sourceTopics": []
+  },
+  {
     "id": "gemini-cli-b8f35e5e85938370",
     "sourceSlug": "gemini-cli",
     "externalId": "470796155",
