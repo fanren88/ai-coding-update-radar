@@ -3,7 +3,7 @@
     "slug": "codex",
     "status": "degraded",
     "lastSuccessAt": "2026-10-24T04:58:18.114Z",
-    "consecutiveErrors": 136,
+    "consecutiveErrors": 137,
     "etag": "W/\"ff3f1bd163de5f8081a1ac951f3c3fc8\"",
     "lastContentHash": "1b337aa7c9b6df83718542da4f6743bdb94b30551a2771a80ee1830c0f4a5de2",
     "lastError": "body_too_large"
@@ -11,26 +11,26 @@
   {
     "slug": "claude-code",
     "status": "healthy",
-    "lastSuccessAt": "2026-12-04T21:09:44.312Z",
+    "lastSuccessAt": "2026-12-08T05:24:07.135Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"c2f4e562fe33927a18b5621405f20bb3c52969568140d4c222aec545210d2b5e\"",
-    "lastContentHash": "7e38bcf9fa74c15633f01a7481aec054ff9ed24d69ddf810712eda9088f808e7",
+    "etag": "W/\"f99fb08575bb762d7498d0bca258de4064263199ee5448f1204d88b90bcfe4c7\"",
+    "lastContentHash": "52fdf151e834fd24e3fc451326fb9bdfe366a5422adf3e5dc0efd22ddb8dcf1a",
     "lastError": null
   },
   {
     "slug": "cursor",
     "status": "healthy",
-    "lastSuccessAt": "2026-12-07T03:47:02.909Z",
+    "lastSuccessAt": "2026-12-08T05:24:07.494Z",
     "consecutiveErrors": 0,
     "etag": null,
-    "lastContentHash": "04cd3f280748e4850bc70983844c840e605d159ed7ed1c45170d60a6950fdbc8",
+    "lastContentHash": "9d84e90ec5dac4cac1050fe840d7e97d9706fd4a6ef4e94656bb527c7246aaf7",
     "lastError": null
   },
   {
     "slug": "github-copilot",
     "status": "degraded",
     "lastSuccessAt": "2026-12-01T03:04:50.708Z",
-    "consecutiveErrors": 13,
+    "consecutiveErrors": 14,
     "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
     "lastContentHash": "a553fb7a6c45f62ebe3da7ecfb7b9822b707545c2f161c2138b8958492c4fa6c",
     "lastError": "host_not_allowed"
@@ -38,10 +38,10 @@
   {
     "slug": "gemini-cli",
     "status": "healthy",
-    "lastSuccessAt": "2026-12-07T16:08:35.679Z",
+    "lastSuccessAt": "2026-12-08T05:24:08.054Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"43615b5df89b994b410d68b738789c8404c34df83582fbd0c58a58a45e8e75f3\"",
-    "lastContentHash": "aa643363e8c5fb0ab3d709b0e5320607bed5a1ad03dafff1594198cc4450bc98",
+    "etag": "W/\"13f863de683b6f20eed792bb3aa09d1ce090e1d9066bd42ee9c245fada3dcd31\"",
+    "lastContentHash": "56c1d14705e44aba96e7e7a9e86551ed2ad5fadf83b62a3ba74588e40278f1dc",
     "lastError": null
   },
   {
