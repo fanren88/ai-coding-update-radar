@@ -1,5 +1,26 @@
 [
   {
+    "id": "gemini-cli-2982d1a272ac3fe8-b88b915aed4fe995",
+    "releaseId": "gemini-cli-2982d1a272ac3fe8",
+    "toolSlug": "gemini-cli",
+    "toolName": "Gemini CLI",
+    "title": "Release v0.75.0-nightly.20261210.g35ffa2f5c",
+    "what": "官方发布了「Release v0.75.0-nightly.20261210.g35ffa2f5c」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Gemini CLI 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "preview",
+    "version": "v0.75.0-nightly.20261210.g35ffa2f5c",
+    "publishedAt": "2026-12-10T01:25:41.000Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
+    "evidence": "## What's Changed\n* chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695\n* Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693\n* Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694\n* fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30713\n* fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude",
+    "generatedBy": "fallback",
+    "sourceTopics": []
+  },
+  {
     "id": "claude-code-14aa597ff9f70454-49488859f50d8ab9",
     "releaseId": "claude-code-14aa597ff9f70454",
     "toolSlug": "claude-code",

@@ -1,5 +1,20 @@
 [
   {
+    "id": "gemini-cli-2982d1a272ac3fe8",
+    "sourceSlug": "gemini-cli",
+    "externalId": "476044896",
+    "version": "v0.75.0-nightly.20261210.g35ffa2f5c",
+    "channel": "preview",
+    "publishedAt": "2026-12-10T01:25:41.000Z",
+    "collectedAt": "2026-12-10T10:45:35.510Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
+    "title": "Release v0.75.0-nightly.20261210.g35ffa2f5c",
+    "body": "## What's Changed\n* chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695\n* Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693\n* Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694\n* fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30713\n* fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude proxy/TLS env vars from workspace .env loading by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30711\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261209.g47337ee16...v0.75.0-nightly.20261210.g35ffa2f5c",
+    "sourceLanguage": "en",
+    "contentHash": "d9e824b662618b92658af90b2622f17c312bf8414a113169c23d2bf9c6083e16",
+    "sourceTopics": []
+  },
+  {
     "id": "claude-code-14aa597ff9f70454",
     "sourceSlug": "claude-code",
     "externalId": "2.1.341",
