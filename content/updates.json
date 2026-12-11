@@ -1,5 +1,26 @@
 [
   {
+    "id": "claude-code-f238c88b50056fb1-94f8b7bbe872aebb",
+    "releaseId": "claude-code-f238c88b50056fb1",
+    "toolSlug": "claude-code",
+    "toolName": "Claude Code",
+    "title": "2.1.346",
+    "what": "官方发布了「2.1.346」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Claude Code 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "stable",
+    "version": "2.1.346",
+    "publishedAt": "2026-12-11T23:53:49.143Z",
+    "sourceUrl": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "evidence": "Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default\n- Added `error.type`, request settings and tool names to OpenTelemetry spans.",
+    "generatedBy": "fallback",
+    "sourceTopics": []
+  },
+  {
     "id": "claude-code-e3049e0d78b38c7c-b71f3b27e58f4af1",
     "releaseId": "claude-code-e3049e0d78b38c7c",
     "toolSlug": "claude-code",
