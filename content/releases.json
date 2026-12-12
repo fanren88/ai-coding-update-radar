@@ -1,5 +1,20 @@
 [
   {
+    "id": "gemini-cli-11e88d8fbbee1983",
+    "sourceSlug": "gemini-cli",
+    "externalId": "479050017",
+    "version": "v0.75.0-nightly.20261212.g2ecf9dce4",
+    "channel": "preview",
+    "publishedAt": "2026-12-12T01:16:46.000Z",
+    "collectedAt": "2026-12-12T15:02:49.236Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4",
+    "title": "Release v0.75.0-nightly.20261212.g2ecf9dce4",
+    "body": "## What's Changed\n* fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30731\n* fix(core): recognize symlinked agent markdown files by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30722\n* fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750\n* fix(core,cli): validate Vertex region format and workspace .env loading by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30760\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261211.g3b93d2ada...v0.75.0-nightly.20261212.g2ecf9dce4",
+    "sourceLanguage": "en",
+    "contentHash": "5b8923e16875789b84b532e37c00c4412dd81eabf6c2a4319183928e9d414260",
+    "sourceTopics": []
+  },
+  {
     "id": "claude-code-f238c88b50056fb1",
     "sourceSlug": "claude-code",
     "externalId": "2.1.346",
