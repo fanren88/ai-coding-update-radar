@@ -1,5 +1,26 @@
 [
   {
+    "id": "gemini-cli-4023128a2eb5e091-5f90b0c6c0ba6115",
+    "releaseId": "gemini-cli-4023128a2eb5e091",
+    "toolSlug": "gemini-cli",
+    "toolName": "Gemini CLI",
+    "title": "Release v0.75.0-nightly.20261213.g2ecf9dce4",
+    "what": "官方发布了「Release v0.75.0-nightly.20261213.g2ecf9dce4」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Gemini CLI 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "preview",
+    "version": "v0.75.0-nightly.20261213.g2ecf9dce4",
+    "publishedAt": "2026-12-13T01:28:47.000Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
+    "evidence": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
+    "generatedBy": "fallback",
+    "sourceTopics": []
+  },
+  {
     "id": "gemini-cli-11e88d8fbbee1983-56cdd9f069bc5e48",
     "releaseId": "gemini-cli-11e88d8fbbee1983",
     "toolSlug": "gemini-cli",
