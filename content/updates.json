@@ -1,5 +1,26 @@
 [
   {
+    "id": "gemini-cli-b3423ecc62e7ae88-09c7ccf64542a5f4",
+    "releaseId": "gemini-cli-b3423ecc62e7ae88",
+    "toolSlug": "gemini-cli",
+    "toolName": "Gemini CLI",
+    "title": "Release v0.75.0-nightly.20261214.g1ae374fd5",
+    "what": "官方发布了「Release v0.75.0-nightly.20261214.g1ae374fd5」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Gemini CLI 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "preview",
+    "version": "v0.75.0-nightly.20261214.g1ae374fd5",
+    "publishedAt": "2026-12-14T01:16:10.000Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5",
+    "evidence": "## What's Changed\n* fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374fd5",
+    "generatedBy": "fallback",
+    "sourceTopics": []
+  },
+  {
     "id": "gemini-cli-4023128a2eb5e091-5f90b0c6c0ba6115",
     "releaseId": "gemini-cli-4023128a2eb5e091",
     "toolSlug": "gemini-cli",
