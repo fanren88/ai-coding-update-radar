@@ -1,6 +1,92 @@
 [
   {
     "year": 2026,
+    "week": 51,
+    "generatedAt": "2026-12-14T15:45:38.180Z",
+    "introZh": "本周收录 19 条官方编程工具更新。",
+    "mustHandle": [],
+    "worthTrying": [],
+    "goodToKnow": [
+      {
+        "id": "gemini-cli-b3423ecc62e7ae88-09c7ccf64542a5f4",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "gemini-cli-4023128a2eb5e091-5f90b0c6c0ba6115",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "gemini-cli-11e88d8fbbee1983-56cdd9f069bc5e48",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "claude-code-f238c88b50056fb1-94f8b7bbe872aebb",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "claude-code-e3049e0d78b38c7c-b71f3b27e58f4af1",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "gemini-cli-38bdf40915802fab-905e4dcde4e2c339",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "gemini-cli-2982d1a272ac3fe8-b88b915aed4fe995",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "workbuddy-7a7382ab06b30020-0f9c22aedb4e05ba",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "claude-code-14aa597ff9f70454-49488859f50d8ab9",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "claude-code-72e9d6b8c7fb2091-b25833474a24b673",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "gemini-cli-3e2a926a63917396-b8c7b74660b3b95f",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "workbuddy-39386c70cb6eb2e8-46a1e64b5761dadf",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "gemini-cli-c3ea461b08b5e30f-dad6a7646da6258f",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "gemini-cli-e2b050608fefe472-2b5fe30c10ac214d",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "claude-code-fe7c20ba2bca22c6-ca2eaf2dec4e2dfa",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "gemini-cli-82f4abc49fbd8ca9-f872ed9d55bbbd2a",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "gemini-cli-e63244dae5d5f637-aadcfb5925029d4b",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "gemini-cli-46a5b555cd73aba1-4248e05d814b716f",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "cursor-a0cb319de246d08b-49c405f382a61215",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      }
+    ]
+  },
+  {
+    "year": 2026,
     "week": 50,
     "generatedAt": "2026-12-07T09:54:26.036Z",
     "introZh": "本周收录 22 条官方编程工具更新。",
