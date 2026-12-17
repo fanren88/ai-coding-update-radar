@@ -1,5 +1,35 @@
 [
   {
+    "id": "gemini-cli-c1407fb7c1adee19",
+    "sourceSlug": "gemini-cli",
+    "externalId": "487013187",
+    "version": "v0.75.0-preview.1",
+    "channel": "preview",
+    "publishedAt": "2026-12-17T20:53:56.000Z",
+    "collectedAt": "2026-12-17T23:51:11.144Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1",
+    "title": "Release v0.75.0-preview.1",
+    "body": "## What's Changed\n* fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30907\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-preview.0...v0.75.0-preview.1",
+    "sourceLanguage": "en",
+    "contentHash": "72733ab6f750642e7d25d538941c679d3aa27805d5589a01cb33a0194aacaefb",
+    "sourceTopics": []
+  },
+  {
+    "id": "gemini-cli-992823ed252b87cc",
+    "sourceSlug": "gemini-cli",
+    "externalId": "487007755",
+    "version": "v0.74.1",
+    "channel": "stable",
+    "publishedAt": "2026-12-17T20:49:21.000Z",
+    "collectedAt": "2026-12-17T23:51:11.144Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+    "title": "Release v0.74.1",
+    "body": "## What's Changed\n* fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30908\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0...v0.74.1",
+    "sourceLanguage": "en",
+    "contentHash": "c1f40079f65aaf1f6ed1cc9e96f1da4de51854678b2ceb41ad09e5beef373ebd",
+    "sourceTopics": []
+  },
+  {
     "id": "claude-code-81d9e9414c3f6da7",
     "sourceSlug": "claude-code",
     "externalId": "2.1.352",

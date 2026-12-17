@@ -1,12 +1,12 @@
 [
   {
     "slug": "codex",
-    "status": "healthy",
+    "status": "degraded",
     "lastSuccessAt": "2026-12-17T19:17:03.962Z",
-    "consecutiveErrors": 0,
+    "consecutiveErrors": 1,
     "etag": "W/\"070a6acc763596e939fe7dfe1b308c8e\"",
     "lastContentHash": "1807dcafad7fd768917afa47748d6febb2f7bcfa5ffe61766d53c5397e9dc629",
-    "lastError": null
+    "lastError": "body_too_large"
   },
   {
     "slug": "claude-code",
@@ -30,7 +30,7 @@
     "slug": "github-copilot",
     "status": "degraded",
     "lastSuccessAt": "2026-12-01T03:04:50.708Z",
-    "consecutiveErrors": 31,
+    "consecutiveErrors": 32,
     "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
     "lastContentHash": "a553fb7a6c45f62ebe3da7ecfb7b9822b707545c2f161c2138b8958492c4fa6c",
     "lastError": "host_not_allowed"
@@ -38,10 +38,10 @@
   {
     "slug": "gemini-cli",
     "status": "healthy",
-    "lastSuccessAt": "2026-12-17T06:31:42.579Z",
+    "lastSuccessAt": "2026-12-17T23:51:11.144Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"d1a3122a48cf4235d9657ec34aafa03844a45c434d1cbcf7b1c800843d0e3691\"",
-    "lastContentHash": "e2a01139724a10700204ce863de6ea4467ac73606138b932e8afcabca55ff97a",
+    "etag": "W/\"f1de05a44bfef64977820cb2dc76137992302616669b5bdd62c5902c4fb8f492\"",
+    "lastContentHash": "52ba89924f8be89598e0b37919b5419af468fd257c390918351774b3c2e2c900",
     "lastError": null
   },
   {
