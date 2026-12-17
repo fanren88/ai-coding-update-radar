@@ -1,5 +1,26 @@
 [
   {
+    "id": "claude-code-81d9e9414c3f6da7-b989c4b7b7cca34e",
+    "releaseId": "claude-code-81d9e9414c3f6da7",
+    "toolSlug": "claude-code",
+    "toolName": "Claude Code",
+    "title": "2.1.352",
+    "what": "官方发布了「2.1.352」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Claude Code 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "stable",
+    "version": "2.1.352",
+    "publishedAt": "2026-12-17T19:17:04.217Z",
+    "sourceUrl": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "evidence": "Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch.",
+    "generatedBy": "fallback",
+    "sourceTopics": []
+  },
+  {
     "id": "claude-code-9b0fe8da7d717673-265b746fe803963a",
     "releaseId": "claude-code-9b0fe8da7d717673",
     "toolSlug": "claude-code",
@@ -273,6 +294,52 @@
     "sourceTopics": []
   },
   {
+    "id": "codex-781b05d431a7a298-10ef8f55d3864e87",
+    "releaseId": "codex-781b05d431a7a298",
+    "toolSlug": "codex",
+    "toolName": "Codex",
+    "title": "Chat and Work are now in one place",
+    "what": "官方发布了「Chat and Work are now in one place」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Codex 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "unknown",
+    "version": null,
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-14-chat-and-work",
+    "evidence": "You can now ask a question, create a file, and take action on the web in the same ChatGPT conversation.",
+    "generatedBy": "fallback",
+    "sourceTopics": [
+      "general"
+    ]
+  },
+  {
+    "id": "codex-084ca46d828405fb-8750ef04d84003de",
+    "releaseId": "codex-084ca46d828405fb",
+    "toolSlug": "codex",
+    "toolName": "Codex",
+    "title": "Skydive in the ChatGPT desktop app for Mac",
+    "what": "官方发布了「Skydive in the ChatGPT desktop app for Mac」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Codex 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "unknown",
+    "version": null,
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-14-skydive",
+    "evidence": "Use Skydive to control your Mac by voice or text and steer ChatGPT as it works.",
+    "generatedBy": "fallback",
+    "sourceTopics": [
+      "general"
+    ]
+  },
+  {
     "id": "gemini-cli-4023128a2eb5e091-5f90b0c6c0ba6115",
     "releaseId": "gemini-cli-4023128a2eb5e091",
     "toolSlug": "gemini-cli",
@@ -418,6 +485,52 @@
     "evidence": "修复专家团任务终止后子成员详情页仍在计时的问题\n\n- 修复关闭锁屏运行后定时任务仍在锁屏状态下执行的问题\n\n- 修复升级后部分会话无法打开的问题\n\n- 修复 AI 编辑 HTML 页面时重复打开新页签、标签栏堆积，以及使用 Cmd+Enter 发送后对话输入框残留选区和指令的问题\n\n- 修复侧边任务栏移动历史会话分组失败但显示成功的问题\n\n- 修复历史会话恢复失败时错误提示信息不足的问题\n\n- 修复网络盘工作区中会话加载失败、无法发起对话的问题\n\n- 修复项目任务加载状态显示位置偏移到内容区左上角的问题",
     "generatedBy": "fallback",
     "sourceTopics": []
+  },
+  {
+    "id": "codex-3b92b4157a459588-4ae08d07f0882988",
+    "releaseId": "codex-3b92b4157a459588",
+    "toolSlug": "codex",
+    "toolName": "Codex",
+    "title": "Codex app 26.1209",
+    "what": "官方发布了「Codex app 26.1209」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Codex 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "stable",
+    "version": "26.1209",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-10-app",
+    "evidence": "Choose Collapse all projects from the Projects menu in the sidebar to hide the chats under each project and keep the project names visible.",
+    "generatedBy": "fallback",
+    "sourceTopics": [
+      "codex-app"
+    ]
+  },
+  {
+    "id": "codex-8a6a130fc25fea47-5eeb7b3b70d243e2",
+    "releaseId": "codex-8a6a130fc25fea47",
+    "toolSlug": "codex",
+    "toolName": "Codex",
+    "title": "ChatGPT for iOS 1.2026.336",
+    "what": "官方发布了「ChatGPT for iOS 1.2026.336」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Codex 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "stable",
+    "version": "1.2026.336",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-10-mobile",
+    "evidence": "Use Read Aloud on completed replies in Cloud tasks and on paired computers signed in with ChatGPT.",
+    "generatedBy": "fallback",
+    "sourceTopics": [
+      "codex-mobile"
+    ]
   },
   {
     "id": "claude-code-14aa597ff9f70454-49488859f50d8ab9",
@@ -588,6 +701,29 @@
     "sourceTopics": []
   },
   {
+    "id": "codex-f94eb043788b187f-6b16be647879a286",
+    "releaseId": "codex-f94eb043788b187f",
+    "toolSlug": "codex",
+    "toolName": "Codex",
+    "title": "Codex app 26.1204",
+    "what": "官方发布了「Codex app 26.1204」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Codex 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "stable",
+    "version": "26.1204",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-08-app",
+    "evidence": "This update shipped on December 8 for macOS and Linux.",
+    "generatedBy": "fallback",
+    "sourceTopics": [
+      "codex-app"
+    ]
+  },
+  {
     "id": "gemini-cli-e63244dae5d5f637-aadcfb5925029d4b",
     "releaseId": "gemini-cli-e63244dae5d5f637",
     "toolSlug": "gemini-cli",
@@ -756,6 +892,29 @@
     "sourceTopics": []
   },
   {
+    "id": "codex-fa98bcfad19e08fc-a7d0efe592597394",
+    "releaseId": "codex-fa98bcfad19e08fc",
+    "toolSlug": "codex",
+    "toolName": "Codex",
+    "title": "Codex app 26.1201",
+    "what": "官方发布了「Codex app 26.1201」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Codex 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "stable",
+    "version": "26.1201",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-04-app",
+    "evidence": "Turn Spell check on or off in Settings > Appearance > Advanced to control whether the app underlines misspelled words in your drafts.",
+    "generatedBy": "fallback",
+    "sourceTopics": [
+      "codex-app"
+    ]
+  },
+  {
     "id": "claude-code-c7a922cb1379c554-b220e06d4d4a1f74",
     "releaseId": "claude-code-c7a922cb1379c554",
     "toolSlug": "claude-code",
@@ -882,6 +1041,29 @@
     "sourceTopics": []
   },
   {
+    "id": "codex-2f21c33ed89c5f10-f1b3e00db23c86ed",
+    "releaseId": "codex-2f21c33ed89c5f10",
+    "toolSlug": "codex",
+    "toolName": "Codex",
+    "title": "Retiring GPT-5.6 Sol and Terra in Codex",
+    "what": "官方发布了「Retiring GPT-5.6 Sol and Terra in Codex」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Codex 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "stable",
+    "version": "5.6",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-02-gpt-56-retirement",
+    "evidence": "On December 2, 2026, Codex removed GPT-5.6 Sol and GPT-5.6 Terra from the model picker for most users.",
+    "generatedBy": "fallback",
+    "sourceTopics": [
+      "general"
+    ]
+  },
+  {
     "id": "claude-code-a76b54a72f472b23-b06c871a15893aa5",
     "releaseId": "claude-code-a76b54a72f472b23",
     "toolSlug": "claude-code",
@@ -985,6 +1167,52 @@
     "evidence": "## WorkBuddy 更新日志 ​",
     "generatedBy": "fallback",
     "sourceTopics": []
+  },
+  {
+    "id": "codex-54fdbd91c654da63-d49316a7dae282f6",
+    "releaseId": "codex-54fdbd91c654da63",
+    "toolSlug": "codex",
+    "toolName": "Codex",
+    "title": "Codex app 26.1123",
+    "what": "官方发布了「Codex app 26.1123」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Codex 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "stable",
+    "version": "26.1123",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-01-app",
+    "evidence": "View a GitHub pull request’s labels in Code Review.",
+    "generatedBy": "fallback",
+    "sourceTopics": [
+      "codex-app"
+    ]
+  },
+  {
+    "id": "codex-7b5d8baec1cc4056-0243b29ae913b2ef",
+    "releaseId": "codex-7b5d8baec1cc4056",
+    "toolSlug": "codex",
+    "toolName": "Codex",
+    "title": "ChatGPT for iOS 1.2026.328",
+    "what": "官方发布了「ChatGPT for iOS 1.2026.328」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Codex 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "stable",
+    "version": "1.2026.328",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-01-mobile",
+    "evidence": "Create and edit Codex Cloud environments on iOS where available.",
+    "generatedBy": "fallback",
+    "sourceTopics": [
+      "codex-mobile"
+    ]
   },
   {
     "id": "github-copilot-ca05aa11881f9341-4a8bba0dc16f8be4",
@@ -1132,6 +1360,29 @@
     "evidence": "Added skills from MCP servers (beta).",
     "generatedBy": "fallback",
     "sourceTopics": []
+  },
+  {
+    "id": "codex-94281297b72be964-505b55f6300bc6ce",
+    "releaseId": "codex-94281297b72be964",
+    "toolSlug": "codex",
+    "toolName": "Codex",
+    "title": "ChatGPT for iOS 1.2026.321",
+    "what": "官方发布了「ChatGPT for iOS 1.2026.321」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Codex 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "stable",
+    "version": "1.2026.321",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-11-25-mobile",
+    "evidence": "Choose whether Recents shows all Codex chats, only chats you sent from this device, or none.",
+    "generatedBy": "fallback",
+    "sourceTopics": [
+      "codex-mobile"
+    ]
   },
   {
     "id": "claude-code-aa15bd86d9534d1a-b389112e1aa71d81",

@@ -1,5 +1,20 @@
 [
   {
+    "id": "claude-code-81d9e9414c3f6da7",
+    "sourceSlug": "claude-code",
+    "externalId": "2.1.352",
+    "version": "2.1.352",
+    "channel": "stable",
+    "publishedAt": "2026-12-17T19:17:04.217Z",
+    "collectedAt": "2026-12-17T19:17:04.217Z",
+    "sourceUrl": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "title": "2.1.352",
+    "body": "- Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`\n- Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options\n- Added tabs to `/diff` for your session's repositories, such as one added with `/add-dir`, and `/diff` support for sessions started in a folder that holds several repositories\n- Added `sandbox.network.allowLocalPorts` to let sandboxed commands on macOS connect to specific localhost ports\n- Added fast mode (`/fast`) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused\n- Added `OTEL_LOG_TOOL_NAMES` to log MCP, skill and plugin names, without tool inputs, in OpenTelemetry's tool, `skill_activated` and `plugin_loaded` events\n- Added Rust to the `/claude-api` skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL\n- Added a warning at startup when `CLAUDE_CONFIG_DIR` starts with `~`: it isn't expanded, so each project gets its own config folder\n- Added warnings to `/doctor` and `claude doctor` when macOS's file-watching service uses too much memory or your shell is slow to start even without its startup files\n- Fixed Claude in Chrome replacing a page you were filling in more often than before when you asked for another website after `/compact` (regression in 2.1.349)\n- Fixed git commands asking every time below a home folder that is a git repository: the prompt now names a command that lets you trust that repository and end the questions (regression in 2.1.349)\n- Fixed `builtin: not found` lines in Bash output when `CLAUDE_CODE_SHELL` is a wrapper script that starts a plain `sh` (regression in 2.1.348)\n- Fixed Bash commands that set a shell variable, such as `X=1; ls`, briefly asking for permission (or being refused with `-p`) early in a session (regression in 2.1.333)\n- Fixed npm updates replacing a working Claude Code with one that doesn't start when the download was cut off\n- Fixed headless, SDK and cloud sessions losing their earlier conversation on resume, for example after an empty message or a background job's report\n- Fixed a message being lost when you sent it after `/clear` while Claude was working\n- Fixed Claude being told that a command or edit was rejected when you pressed Esc after it had started, which could make it do the work twice\n- Fixed workflow agents starting over from the beginning after a usage limit reset, or when you resumed the workflow; they can now continue from where they stopped\n- Fixed `claude -p` results holding only the last part of Claude's answer, or nothing when the reply ends in thinking (anthropics/claude-code#117290, anthropics/claude-code#117229)\n- Fixed removing a worktree deleting the files of a disk or folder mounted inside it (Linux and WSL)\n- Fixed `claude purge` deleting the sessions of another project with a similar path, such as `my_app` when purging `my-app`; any memory that the two share is still deleted\n- Fixed moving a session to the background, with `←`, `/background` or the exit dialog, losing a conversation that was never saved to disk; the session now stays open and says why\n- Fixed a background copy made with `claude --bg --resume <id>` losing its conversation when restarted before its first turn\n- Fixed one very long message making every later message fail with \"Prompt is too long\" on Bedrock, Vertex, Foundry and gateways, and with telemetry off\n- Fixed very long sessions' transcripts growing by gigabytes, and resuming slowly, because every compaction saved another list of all tool calls\n- Fixed Claude Desktop sessions overwriting the signed-in account in `~/.claude.json`, which could switch a terminal or VS Code session on the same machine to another account or organization\n- Fixed being signed out when another program starts Claude Code and stops it right after its first answer, while your login is being renewed\n- Fixed skills synced from claude.ai failing with \"Unknown skill\" after another session renewed the login, and synced plugins disappearing on a computer signed in to two accounts or organizations\n- Fixed claude.ai connectors still showing as needing authentication in new sessions after you signed in to them again on claude.ai\n- Fixed an expired claude.ai login showing \"This session belongs to another account\" when a Console key or `ant auth login` profile is also saved\n- Fixed an ended subscription being reported as \"Your organization has disabled Claude subscription access\", or by `/model` as a raw \"OAuth authentication is currently not allowed\" error\n- Fixed some subscription logins showing as \"Claude API\", and messages blaming your organization for a spend limit or a usage credits setting that is your own\n- Fixed Claude apps gateway sessions defaulting to Opus 4.7 and Sonnet 4.6 instead of the newest Opus and Sonnet that the gateway offers\n- Fixed the Default, `opus` and `sonnet` models failing every turn when an `ANTHROPIC_BASE_URL` gateway refuses the newest model; turns now move to the previous one\n- Fixed `claude --agent` failing on the Claude API, Bedrock, Vertex and Foundry when the agent's `model: opus` (or another family) isn't available; it now steps down to an older model\n- Fixed tool calls failing with a missing parameter behind gateways that send a call's whole input at once instead of in pieces (anthropics/claude-code#117301)\n- Fixed `CLAUDE_CODE_EXTRA_BODY` failing all prompts when it turns thinking off on a model that allows it, and WebFetch and prompt hooks on one that refuses its `thinking` (anthropics/claude-code#99832)\n- Fixed background subagents in the desktop app, VS Code, `claude -p` and the SDK not resuming, after their command or Monitor finished, until the main conversation's first turn ended\n- Fixed a subagent refusing to continue after Claude stopped it, because it was told you had rejected its command\n- Fixed programs started by a stopped subagent staying alive, and a subagent's result getting lost after another agent messaged it, on Bedrock, Vertex and Foundry, or with telemetry off\n- Fixed a stopped teammate still running its queued tool calls\n- Fixed sessions still showing as needing input after you answered Claude's question while a background agent was running\n- Fixed cloud sessions starting a turn by themselves right after you press Stop because a notification was waiting; it is now read after your next turn\n- Fixed Remote Control messages going unanswered while the `/remote-control` dialog was open, and file links in Claude's replies not opening over Remote Control after Claude changed into a subfolder\n- Fixed wake-ups that Claude schedules for itself often running as a `/loop` that nobody started\n- Fixed `/goal` running past a turn limit such as \"or stop after 20 turns\", or stopping short of it\n- Fixed plan mode asking you to approve a blank plan when Claude hadn't saved the plan to its file, and losing a picture pasted into the approval prompt when you approved the plan\n- Fixed a plan approved with \"clear context\" starting without Claude being told its working directory, model, tools, agents and skills\n- Fixed the first turn after `/goal`, a `!` command or an MCP prompt starting without plan mode's instructions\n- Fixed `/compact` and auto-compaction erasing the messages on screen in the classic renderer; they now stay in scrollback, except in screen reader mode\n- Fixed the spinner and elapsed time freezing in fullscreen on macOS and Linux after a file edit or after scrolling away and back\n- Fixed the `/` menu closing when typing a command or skill name with accented, Japanese, Chinese, Korean or Cyrillic letters\n- Fixed letters going missing after some emoji, and background sessions redrawing the whole pane at every small change, in tmux 3.7\n- Fixed an unknown-command error repeating in a loop after `source ~/.zshrc` or `source ~/.bashrc` when mise is set up\n- Fixed Grep on macOS repeating a finished search, and sometimes losing its matches, when a file in the folder is stored only online\n- Fixed built-in tool calls being refused when a `PreToolUse` hook in managed settings returned `updatedInput` with a field the tool doesn't have\n- Fixed plugins enabled by server-managed settings loading without their MCP servers, skills or agents in VS Code and the desktop app when those settings weren't cached\n- Fixed server-managed `autoCompactWindow` being ignored in sessions that start without cached managed settings; running sessions now also follow changes to a managed window\n- Fixed `/reload-plugins` not restarting a plugin's local MCP server that had failed to start, and mouse clicks not moving the cursor in a plugin's input field (anthropics/claude-code#116701)\n- Fixed `/sandbox exclude` being refused when `--settings` turns the sandbox on (anthropics/claude-code#98592), and `claude doctor` printing nothing when a macOS sandbox blocks the Keychain\n- Fixed Claude repeating a connector's action, such as sending an email, when a new message from you cut it off\n- Fixed Claude still saving memories in a conversation resumed with auto-memory turned off by `CLAUDE_CODE_DISABLE_AUTO_MEMORY` or `--safe-mode`\n- Fixed Claude not seeing why a command was flagged after you answer No to a dangerous `rm`, or to auto mode's prompt after repeated blocks, on Opus 5.5 and later models\n- Fixed `claude -p --input-format stream-json` failing with \"This model does not support assistant message prefill\" when a user message with empty `content` followed a reply\n- Fixed `claude setup-token` printing its token with a line break in narrow terminals, which made a copied token fail to sign in\n- Windows: Fixed conversation history losing messages when antivirus, backup or sync software briefly locked the transcript file\n- Windows: Fixed programs such as `tail`, `grep` and dev servers running on after a Monitor or `npm run` was stopped\n- Windows: Fixed Glob and Grep finding nothing for a pattern such as `src/*.ts` when searching a folder below the working directory\n- Windows: Fixed rows shifting one column further left on each line after opening a background session, until the window was resized\n- Improved reliability on recent macOS versions, where pasting text into the terminal could make the system end a session\n- Improved `/model` behind a Claude apps gateway: it now shows the Opus, Sonnet and Haiku versions that the gateway offers\n- Improved `/mcp` to list a project's `.mcp.json` servers that are pending approval or were rejected, with what to do about each\n- Improved auto mode on Bedrock, Vertex, Foundry and gateways: the safety check of a subagent's actions now reads your recent messages\n- Improved Node's `fetch` and `https` in the macOS and Linux sandbox: when they can't reach an allowed host, Claude is told to retry with `NODE_USE_ENV_PROXY=1`, which sandbox auto-allow now accepts\n- Windows: Improved Grep and Glob speed by reusing one search process, including on Bedrock, Vertex and Foundry; to opt out, set `USE_BUILTIN_RIPGREP=0` with `rg` on `PATH`\n- Updated Claude apps gateway defaults: to stay on an older Opus or Sonnet, set `ANTHROPIC_DEFAULT_OPUS_MODEL` or `ANTHROPIC_DEFAULT_SONNET_MODEL`\n- Changed `/code-review` in `claude -p` and VS Code, on Opus 5.5 and Fable below max effort, to look for missed bugs and hide minor findings; `--include-nits` or `--include-pre-existing` shows them\n- Changed auto mode to block a recursive delete that its safety check flags even if an ask rule covers it, where you can allow a blocked command; the rule's prompt opens once you allow a retry\n- Changed fullscreen scroll acceleration to be off by default in Terminal.app, Ghostty and Rex; set `wheelScrollAccelerationEnabled` to `true` to turn it back on\n- Changed commands over a minute old to move to the background when a subagent has a message, on Bedrock, Vertex and Foundry, or with telemetry off (not in `claude -p` or on self-hosted runners)\n- Changed `PostToolUse` hooks to see an empty success, with no output, for a command moved this way; `CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1` avoids this but turns off all background tasks\n- Changed Pro, Max and Ultra sessions with custom certificate or TLS settings: some model requests now use paths under `/v1/messages/`. Proxy rules should match the `/v1/messages` prefix\n- Changed soon (January 5, 2027 or later): all paid subscriptions behind a proxy or custom CA will send some requests to paths under `/v1/messages/`. Proxy rules should match the `/v1/messages` prefix\n- Changed subscriptions to events from MCP servers to no longer end after 30 minutes in Remote Control, VS Code and Claude Desktop sessions\n- Changed the folder trust question in `claude remote-control` and `claude ultrareview` to a menu that starts on No\n- Changed `claude plugin list --json` to show `${user_config.*}` placeholders for a plugin's `.mcpb` or `.dxt` server, as it does for other plugin servers\n- Changed the Artifact tool to publish pages and files of up to 32 MiB, up from 23 MiB\n- Changed auto-compact in Claude Desktop's Claude tab on third-party providers to a 500K window on Sonnet 5.5 and Haiku 5.5 (was 1M); admins can set `autoCompactWindow` to change it\n- Removed the experimental `CLAUDE_CODE_ENABLE_XAA` sign-in for MCP servers (`claude mcp xaa`, `--xaa`, `oauth.xaa`, `xaaIdp`); these servers now use normal OAuth sign-in in `/mcp`\n- Self-hosted runner: Added log warnings for a broken `managed-mcp.json`, invalid managed settings, `mcpServers` in `settings.json` (ignored there), and a host's MCP server that fails or needs a sign-in\n- Self-hosted runner: Changed (breaking) log text, so update your alerts. `may be severed` and `NOT reaching the child` are gone; look for `WARNING` lines with `NOT delivered` or `never acked`\n- Self-hosted runner: Changed (breaking) `EnterWorktree`, with workspace trust, to refuse a submodule or a repository the session didn't start with; use `cd`, or add `--add-dir <path>` in your wrapper\n- [VSCode] Added a warning in the last 3 days before your sign-in expires, with a link to sign in again\n- [VSCode] Fixed \"string not found\" after changing a proposed edit of text with direction marks, such as Hebrew or Arabic (regression in 2.1.349)\n- [VSCode] Fixed a session leaving Manual mode when reloaded or reopened after another mode was picked in a different session\n- [VSCode] Fixed code typed into a leftover tab of a proposed edit, such as one opened from Search, being lost when you saved it; that tab is now read-only\n- [VSCode] Fixed a proposed edit being rejected and your own changes to it lost when you clicked Claude Code's terminal tab, then closed the diff tab and chose Save\n- [VSCode] Fixed some prompts being lost when the window reloaded while Claude Code was starting, and the \"stopped responding\" notice hiding unsent text\n- [VSCode] Fixed a chat that stopped at the usage limit starting a turn by itself after the window reloaded\n- [VSCode] Fixed chats failing to start with \"toUpperCase is not a function\" when certain other extensions are installed (anthropics/claude-code#116393)\n- [VSCode] Fixed a false \"Diffs didn't load\" warning, and a false plugin warning on tool calls, after a remote window was minimized\n- [Claude Code on the web] Added a warning when the GitHub repository you pick for a cloud session is one your GitHub account may not be able to access or push to\n- [Claude Code on the web] Added a \"Skip for now\" button to the GitHub step of cloud session setup for some Team and Enterprise members, who before couldn't continue without connecting GitHub\n- [Claude Code on the web] Fixed editing a message, Rewind and side chats often failing in cloud sessions that had stopped while idle; they now usually start the session again\n- [Claude Code on the web] Fixed some cloud sessions starting with repositories missing when the first clone was interrupted; the session now usually clones them again\n- [Claude Code on the web] Fixed an MCP server's form, which asks for your input, disappearing when you reload a cloud session's page, or not showing if you open the session while it waits\n- [Claude Code on the web] Fixed some cloud sessions looking idle in the sidebar while Claude waited for a build or test run it had started in the background\n- [Claude Code on the web] Changed scheduled tasks whose model your organization turned off: a Sonnet task, for example, now usually runs on the newest allowed Sonnet instead of switching to Opus\n- [Claude Tag] Added effort control in Slack: mention Claude with `!effort` and a level, such as `!effort xhigh`, to set how hard it works in that thread\n- [Claude Tag] Added path patterns to allowed domains in access bundles, so admins can allow only some paths on a domain\n- [Code Review] Fixed some new pull requests never getting a review when Claude didn't receive the notice that they opened; a label, reviewer or edit soon after can now start one",
+    "sourceLanguage": "en",
+    "contentHash": "08292bb54c4f695f6594182fd2c7086cca2770d01aeb26ab167082e0095dcf26",
+    "sourceTopics": []
+  },
+  {
     "id": "claude-code-9b0fe8da7d717673",
     "sourceSlug": "claude-code",
     "externalId": "2.1.351",
@@ -195,6 +210,40 @@
     "sourceTopics": []
   },
   {
+    "id": "codex-781b05d431a7a298",
+    "sourceSlug": "codex",
+    "externalId": "2026-12-14:Chat and Work are now in one place",
+    "version": null,
+    "channel": "unknown",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "collectedAt": "2026-12-17T19:17:03.962Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-14-chat-and-work",
+    "title": "Chat and Work are now in one place",
+    "body": "You can now ask a question, create a file, and take action on the web in the same ChatGPT conversation. Start on Instant and let ChatGPT switch to higher reasoning for complex tasks, or select the model name in the message box to choose a level yourself.\n\nThe update is rolling out on the web, desktop, and mobile for Plus, Pro, and Business users. On these plans, ChatGPT and Codex now share a usage allowance. Text replies on Instant don’t count toward it.\n\nSee what’s changing in ChatGPT.",
+    "sourceLanguage": "en",
+    "contentHash": "97c6fed58b9d36fc38b46fddb7300772eb8fa21bb7f01650cb94742db6e108f0",
+    "sourceTopics": [
+      "general"
+    ]
+  },
+  {
+    "id": "codex-084ca46d828405fb",
+    "sourceSlug": "codex",
+    "externalId": "2026-12-14:Skydive in the ChatGPT desktop app for Mac",
+    "version": null,
+    "channel": "unknown",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "collectedAt": "2026-12-17T19:17:03.962Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-14-skydive",
+    "title": "Skydive in the ChatGPT desktop app for Mac",
+    "body": "Use Skydive to control your Mac by voice or text and steer ChatGPT as it works.",
+    "sourceLanguage": "en",
+    "contentHash": "0e3b128e9e7a2f5c3ee71e36ea0670021ceb0b8934bba63b0bf1a5a770e6d569",
+    "sourceTopics": [
+      "general"
+    ]
+  },
+  {
     "id": "gemini-cli-4023128a2eb5e091",
     "sourceSlug": "gemini-cli",
     "externalId": "479992870",
@@ -298,6 +347,40 @@
     "sourceLanguage": "zh",
     "contentHash": "a38525bf018bede88e8f44b26486a9d941b5c8472d9f41a6d924d4074e1e52be",
     "sourceTopics": []
+  },
+  {
+    "id": "codex-3b92b4157a459588",
+    "sourceSlug": "codex",
+    "externalId": "2026-12-10:Codex app 26.1209",
+    "version": "26.1209",
+    "channel": "stable",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "collectedAt": "2026-12-17T19:17:03.962Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-10-app",
+    "title": "Codex app 26.1209",
+    "body": "## New features\n\n- Choose Collapse all projects from the Projects menu in the sidebar to hide the chats under each project and keep the project names visible.\n\n- In Code Review, open Sidebar display options and turn on Recents to revisit pull requests you’ve opened.\n\n- To see test file changes without expanding each diff, turn off Collapse test files by default in the pull request’s diff options or in Settings > Code Review.\n\n- In a ChatGPT draft, select text and paste a URL to turn the selection into a link.\n\n## Performance improvements and bug fixes\n\n- If you leave a new comment unfinished under Summary > Activity, your draft reappears when you return to that pull request with the same account.\n\n- When you browse a site in the app and the site reports unsaved changes, the browser asks whether you want to leave the page.\n\n- Fixed copy and paste shortcuts in the integrated terminal on Windows and Linux with Cyrillic keyboard layouts.\n\n- If a steering message fails to send or stalls, it reappears in the message queue.\n\n- Codex warns you if a worktree checkout may be incomplete and keeps the last good snapshot.\n\n- On Windows, the app waits for Codex to restart before reporting that sandbox setup is complete.",
+    "sourceLanguage": "en",
+    "contentHash": "264a402694727e44e437cd461602baa1d407aabdfa1bc1c3947fc9ed3c0db0f0",
+    "sourceTopics": [
+      "codex-app"
+    ]
+  },
+  {
+    "id": "codex-8a6a130fc25fea47",
+    "sourceSlug": "codex",
+    "externalId": "2026-12-10:ChatGPT for iOS 1.2026.336",
+    "version": "1.2026.336",
+    "channel": "stable",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "collectedAt": "2026-12-17T19:17:03.962Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-10-mobile",
+    "title": "ChatGPT for iOS 1.2026.336",
+    "body": "## New features\n\n- Use Read Aloud on completed replies in Cloud tasks and on paired computers signed in with ChatGPT.\n\n- Share files directly from the file viewer.\n\n- Search for Cloud computers and saved environments in the environment picker.\n\n## Improvements and bug fixes\n\n- Saved chats open sooner, and Cloud transcripts recover missing messages in order after reconnecting.\n\n- Remote chats stay visible while the app reconnects to your computer.\n\n- Retrying a prompt that didn’t send keeps your unsent draft.\n\n- Attach photos to Cloud tasks without a saved environment.\n\n- Change badges on paired hosts count staged, unstaged, and untracked changes in the selected worktree.",
+    "sourceLanguage": "en",
+    "contentHash": "721d6f396c8c1530a04344dd73cd12263e5ca7374a7f6143251a2fab69d13d40",
+    "sourceTopics": [
+      "codex-mobile"
+    ]
   },
   {
     "id": "claude-code-14aa597ff9f70454",
@@ -420,6 +503,23 @@
     "sourceTopics": []
   },
   {
+    "id": "codex-f94eb043788b187f",
+    "sourceSlug": "codex",
+    "externalId": "2026-12-08:Codex app 26.1204",
+    "version": "26.1204",
+    "channel": "stable",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "collectedAt": "2026-12-17T19:17:03.962Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-08-app",
+    "title": "Codex app 26.1204",
+    "body": "This update shipped on December 8 for macOS and Linux. Windows followed in a separate Microsoft Store rollout.\n\n## New features\n\n- In pull request comments, see which lines a reviewer suggests replacing or deleting. You can copy the suggested replacement.\n\n- For a file from an SSH project, choose Download a copy in the Open menu to save it to your computer’s Downloads folder.\n\n- When automatic review ends a turn after repeated denials, Codex shows the last blocked action and its reason when available, along with ways to continue.\n\n- Admins can block local Codex sessions on a managed device. They can also disable desktop pets or just pet creation.\n\n## Performance improvements and bug fixes\n\n- Using Find in a PDF preview keeps your chat search intact.\n\n- Pressing the close shortcut twice in quick succession no longer closes the app window after you close a browser tab.\n\n- If you switch checkouts while confirming Revert or Delete, the app asks you to cancel and try again in the new checkout.\n\n- When downloads from the same site start at once, the browser applies your saved decision without asking again for each file.\n\n- On Windows, Save As defaults to the original file type when you download a document or image.",
+    "sourceLanguage": "en",
+    "contentHash": "82a1cd9942dd31ed7c8e861e84afc97e6b3a194a26fb04c9e138ce2603b75123",
+    "sourceTopics": [
+      "codex-app"
+    ]
+  },
+  {
     "id": "gemini-cli-e63244dae5d5f637",
     "sourceSlug": "gemini-cli",
     "externalId": "472047545",
@@ -540,6 +640,23 @@
     "sourceTopics": []
   },
   {
+    "id": "codex-fa98bcfad19e08fc",
+    "sourceSlug": "codex",
+    "externalId": "2026-12-04:Codex app 26.1201",
+    "version": "26.1201",
+    "channel": "stable",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "collectedAt": "2026-12-17T19:17:03.962Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-04-app",
+    "title": "Codex app 26.1201",
+    "body": "## New features\n\n- Turn Spell check on or off in Settings > Appearance > Advanced to control whether the app underlines misspelled words in your drafts.\n\n- When approving a browser download, choose Allow for this site to allow future downloads from that site in all chats. If you choose to allow downloads from all sites, the app asks you to confirm. Blocked sites stay blocked.\n\n## Performance improvements and bug fixes\n\n- If a fork still uses an archived chat’s history, the app explains why you can’t delete the original chat yet.\n\n- The integrated terminal keeps your place when you scroll back as new output arrives.\n\n- When you restore a worktree, the app shows progress as Git checks out your files.\n\n- When you fork a chat into a new worktree, Codex no longer copies nested worktrees along with your changes.\n\n- When you compare a linked worktree with the default branch, Review uses the remote branch even if a local branch has the same name.\n\n- Fixed an issue that could prevent the Windows app from starting with a profile created in Windows Subsystem for Linux (WSL).",
+    "sourceLanguage": "en",
+    "contentHash": "eb725ae34acd34f398e2915d8a2c2a44a736c55125f4b49451f3d1a294e664b9",
+    "sourceTopics": [
+      "codex-app"
+    ]
+  },
+  {
     "id": "claude-code-c7a922cb1379c554",
     "sourceSlug": "claude-code",
     "externalId": "2.1.336",
@@ -630,6 +747,23 @@
     "sourceTopics": []
   },
   {
+    "id": "codex-2f21c33ed89c5f10",
+    "sourceSlug": "codex",
+    "externalId": "2026-12-02:Retiring GPT-5.6 Sol and Terra in Codex",
+    "version": "5.6",
+    "channel": "stable",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "collectedAt": "2026-12-17T19:17:03.962Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-02-gpt-56-retirement",
+    "title": "Retiring GPT-5.6 Sol and Terra in Codex",
+    "body": "On December 2, 2026, Codex removed GPT-5.6 Sol and GPT-5.6 Terra from the model picker for most users.\n\nYou can keep working in your existing threads. Starting December 23, Codex will automatically switch models the next time you send a message in an affected thread.\n\n- GPT-5.6 Sol → GPT-6.2 Sol\n\n- GPT-5.6 Terra → GPT-6.1 Terra",
+    "sourceLanguage": "en",
+    "contentHash": "1b5e7db59e3944eb307d2c3c93c61b68961dda9742ab8b6e884c734892a3c343",
+    "sourceTopics": [
+      "general"
+    ]
+  },
+  {
     "id": "claude-code-a76b54a72f472b23",
     "sourceSlug": "claude-code",
     "externalId": "2.1.334",
@@ -703,6 +837,40 @@
     "sourceLanguage": "en",
     "contentHash": "e6f6ac58e5d8395741131d195e854dd6006600f156d4aba3112fc5647e5962f6",
     "sourceTopics": []
+  },
+  {
+    "id": "codex-54fdbd91c654da63",
+    "sourceSlug": "codex",
+    "externalId": "2026-12-01:Codex app 26.1123",
+    "version": "26.1123",
+    "channel": "stable",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "collectedAt": "2026-12-17T19:17:03.962Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-01-app",
+    "title": "Codex app 26.1123",
+    "body": "## New features\n\n- View a GitHub pull request’s labels in Code Review. If you have permission to edit them, you can search the repository’s labels and add or remove them without leaving the app.\n\n- In Settings > Keyboard shortcuts > Navigation, choose a group of numbered shortcuts for tabs or chats. Select Customize to change individual shortcuts.\n\n- On macOS and Windows, open Settings > General and turn on Update app when idle to let the app restart and install updates while your computer is idle. This option requires in-app updates.\n\n- With the December 2 updates, your dot’s Activity panel groups tasks by the day of their latest update. You can filter by status and hide scheduled tasks.\n\n## Performance improvements and bug fixes\n\n- Find matches in earlier messages while Codex is still writing its reply.\n\n- If a refresh fails in Review, the previous diff stays visible until you refresh again.\n\n- Use the mouse wheel to scroll through attachments in the message box or tabs in the side panel.",
+    "sourceLanguage": "en",
+    "contentHash": "24f4024029ac79ab14a1c88808b6113f410ddb086bed407d8f145620daedb963",
+    "sourceTopics": [
+      "codex-app"
+    ]
+  },
+  {
+    "id": "codex-7b5d8baec1cc4056",
+    "sourceSlug": "codex",
+    "externalId": "2026-12-01:ChatGPT for iOS 1.2026.328",
+    "version": "1.2026.328",
+    "channel": "stable",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "collectedAt": "2026-12-17T19:17:03.962Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-12-01-mobile",
+    "title": "ChatGPT for iOS 1.2026.328",
+    "body": "## New features\n\n- Create and edit Codex Cloud environments on iOS where available. Choose a saved environment or select a starting folder on a registered Cloud computer.\n\n- Cloud side chats stay saved so you can reopen them from the original task.\n\n- Choose a model and project in the Ask Codex shortcut.\n\n## Improvements and bug fixes\n\n- Codex task links in replies open in the app rather than Safari.\n\n- The manual pairing screen opens with the keyboard ready and all eight code cells visible.\n\n- The file picker explains when an attachment is too large and returns you to your draft.\n\n- Fixed unpinned chats reappearing in Pinned after relaunch and the cursor moving while you type a follow-up.",
+    "sourceLanguage": "en",
+    "contentHash": "fcdac041fe6832f248c92dae499fb16b7cd1e82871055668aa7ccac25abbf82c",
+    "sourceTopics": [
+      "codex-mobile"
+    ]
   },
   {
     "id": "github-copilot-ca05aa11881f9341",
@@ -808,6 +976,23 @@
     "sourceLanguage": "en",
     "contentHash": "72582a954534b02aabb6bcec3c0806a49832aa9acc25cbf2bc9ab133990848d3",
     "sourceTopics": []
+  },
+  {
+    "id": "codex-94281297b72be964",
+    "sourceSlug": "codex",
+    "externalId": "2026-11-25:ChatGPT for iOS 1.2026.321",
+    "version": "1.2026.321",
+    "channel": "stable",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "collectedAt": "2026-12-17T19:17:03.962Z",
+    "sourceUrl": "https://learn.chatgpt.com/docs/changelog#codex-2026-11-25-mobile",
+    "title": "ChatGPT for iOS 1.2026.321",
+    "body": "## New features\n\n- Choose whether Recents shows all Codex chats, only chats you sent from this device, or none.\n\n- Copy links directly from messages in a task.\n\n## Improvements and bug fixes\n\n- Pulling to refresh starts loading tasks from connected computers sooner. Pinned chats and custom sections keep their order as the list reloads.\n\n- Fixed duplicate prompts in Cloud tasks and inline images overlapping transcript text.\n\n- The open task stays in place when you rotate your device.\n\n- Fixed a crash when opening the Codex sidebar on early iOS 27.2 betas.",
+    "sourceLanguage": "en",
+    "contentHash": "0b8059b7523475e052658130ba754ba8c9c2a97cf7779655a47ef382e493d391",
+    "sourceTopics": [
+      "codex-mobile"
+    ]
   },
   {
     "id": "claude-code-aa15bd86d9534d1a",
