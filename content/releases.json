@@ -1,5 +1,20 @@
 [
   {
+    "id": "gemini-cli-519b463c1a9222f0",
+    "sourceSlug": "gemini-cli",
+    "externalId": "487250238",
+    "version": "v0.76.0-nightly.20261218.gd2cc59adf",
+    "channel": "preview",
+    "publishedAt": "2026-12-18T01:11:33.000Z",
+    "collectedAt": "2026-12-18T05:51:55.520Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf",
+    "title": "Release v0.76.0-nightly.20261218.gd2cc59adf",
+    "body": "## What's Changed\n* fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30835\n* fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30893\n* fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30894\n* fix(cli): handle registry ports when deriving sandbox container names by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30909\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261217.g34a994f4e...v0.76.0-nightly.20261218.gd2cc59adf",
+    "sourceLanguage": "en",
+    "contentHash": "ad63940da34495c4dc0f04c4828b0c8417bb4408507f3e7d8b1873a570c27296",
+    "sourceTopics": []
+  },
+  {
     "id": "gemini-cli-c1407fb7c1adee19",
     "sourceSlug": "gemini-cli",
     "externalId": "487013187",

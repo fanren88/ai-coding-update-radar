@@ -1,5 +1,26 @@
 [
   {
+    "id": "gemini-cli-519b463c1a9222f0-1c85f96da80aa735",
+    "releaseId": "gemini-cli-519b463c1a9222f0",
+    "toolSlug": "gemini-cli",
+    "toolName": "Gemini CLI",
+    "title": "Release v0.76.0-nightly.20261218.gd2cc59adf",
+    "what": "官方发布了「Release v0.76.0-nightly.20261218.gd2cc59adf」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Gemini CLI 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "preview",
+    "version": "v0.76.0-nightly.20261218.gd2cc59adf",
+    "publishedAt": "2026-12-18T01:11:33.000Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf",
+    "evidence": "## What's Changed\n* fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30835\n* fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30893\n* fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30894\n* fix(cli): handle registry ports when deriving sandbox container names by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30",
+    "generatedBy": "fallback",
+    "sourceTopics": []
+  },
+  {
     "id": "gemini-cli-c1407fb7c1adee19-be2698e2c7dab106",
     "releaseId": "gemini-cli-c1407fb7c1adee19",
     "toolSlug": "gemini-cli",
