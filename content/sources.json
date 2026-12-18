@@ -3,7 +3,7 @@
     "slug": "codex",
     "status": "degraded",
     "lastSuccessAt": "2026-12-17T19:17:03.962Z",
-    "consecutiveErrors": 4,
+    "consecutiveErrors": 5,
     "etag": "W/\"070a6acc763596e939fe7dfe1b308c8e\"",
     "lastContentHash": "1807dcafad7fd768917afa47748d6febb2f7bcfa5ffe61766d53c5397e9dc629",
     "lastError": "body_too_large"
@@ -11,10 +11,10 @@
   {
     "slug": "claude-code",
     "status": "healthy",
-    "lastSuccessAt": "2026-12-17T19:17:04.217Z",
+    "lastSuccessAt": "2026-12-18T23:52:46.995Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"ac40abe14e2e488270e54c7ac70484452350bc9b7b82aa7991e2d0625c0bfa04\"",
-    "lastContentHash": "fe0efd22986a6ef2fb93ec3132a7f693b4e15ab2fd2b4cc49aaa2edc60799613",
+    "etag": "W/\"e1fc73eb12cb1a85f56df0634532375715e759e064ea6c089c74c52f8ba91636\"",
+    "lastContentHash": "06305c33e3492e7d1700fd563db24572681761b078beadaf746a066a2c17bbf1",
     "lastError": null
   },
   {
@@ -30,7 +30,7 @@
     "slug": "github-copilot",
     "status": "degraded",
     "lastSuccessAt": "2026-12-01T03:04:50.708Z",
-    "consecutiveErrors": 35,
+    "consecutiveErrors": 36,
     "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
     "lastContentHash": "a553fb7a6c45f62ebe3da7ecfb7b9822b707545c2f161c2138b8958492c4fa6c",
     "lastError": "host_not_allowed"
