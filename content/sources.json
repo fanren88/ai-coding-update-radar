@@ -3,7 +3,7 @@
     "slug": "codex",
     "status": "degraded",
     "lastSuccessAt": "2026-12-17T19:17:03.962Z",
-    "consecutiveErrors": 6,
+    "consecutiveErrors": 7,
     "etag": "W/\"070a6acc763596e939fe7dfe1b308c8e\"",
     "lastContentHash": "1807dcafad7fd768917afa47748d6febb2f7bcfa5ffe61766d53c5397e9dc629",
     "lastError": "body_too_large"
@@ -30,7 +30,7 @@
     "slug": "github-copilot",
     "status": "degraded",
     "lastSuccessAt": "2026-12-01T03:04:50.708Z",
-    "consecutiveErrors": 37,
+    "consecutiveErrors": 38,
     "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
     "lastContentHash": "a553fb7a6c45f62ebe3da7ecfb7b9822b707545c2f161c2138b8958492c4fa6c",
     "lastError": "host_not_allowed"
