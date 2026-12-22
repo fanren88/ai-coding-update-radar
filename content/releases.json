@@ -1,5 +1,20 @@
 [
   {
+    "id": "claude-code-219d06fcb513de3d",
+    "sourceSlug": "claude-code",
+    "externalId": "2.1.355",
+    "version": "2.1.355",
+    "channel": "stable",
+    "publishedAt": "2026-12-22T07:00:07.502Z",
+    "collectedAt": "2026-12-22T07:00:07.502Z",
+    "sourceUrl": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "title": "2.1.355",
+    "body": "- Bug fixes and reliability improvements",
+    "sourceLanguage": "en",
+    "contentHash": "0bb63577f18cd1f6be0078450c088885e11b9f196ef965f9966b81afc8e0368c",
+    "sourceTopics": []
+  },
+  {
     "id": "claude-code-57df6644b18728de",
     "sourceSlug": "claude-code",
     "externalId": "2.1.354",
