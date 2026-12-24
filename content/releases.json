@@ -1,5 +1,20 @@
 [
   {
+    "id": "claude-code-579cfeba8119527d",
+    "sourceSlug": "claude-code",
+    "externalId": "2.1.358",
+    "version": "2.1.358",
+    "channel": "stable",
+    "publishedAt": "2026-12-24T09:16:20.731Z",
+    "collectedAt": "2026-12-24T09:16:20.731Z",
+    "sourceUrl": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "title": "2.1.358",
+    "body": "- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing",
+    "sourceLanguage": "en",
+    "contentHash": "42aa83503f09fc3f74386003382ddeb6ae32e0c90944fe224a621ea232c2162f",
+    "sourceTopics": []
+  },
+  {
     "id": "claude-code-97f4500478caa7d5",
     "sourceSlug": "claude-code",
     "externalId": "2.1.357",
