@@ -3,19 +3,19 @@
     "slug": "codex",
     "status": "degraded",
     "lastSuccessAt": "2026-12-17T19:17:03.962Z",
-    "consecutiveErrors": 26,
+    "consecutiveErrors": 27,
     "etag": "W/\"070a6acc763596e939fe7dfe1b308c8e\"",
     "lastContentHash": "1807dcafad7fd768917afa47748d6febb2f7bcfa5ffe61766d53c5397e9dc629",
     "lastError": "body_too_large"
   },
   {
     "slug": "claude-code",
-    "status": "degraded",
-    "lastSuccessAt": "2026-12-24T09:16:20.731Z",
-    "consecutiveErrors": 1,
+    "status": "healthy",
+    "lastSuccessAt": "2026-12-25T06:54:48.856Z",
+    "consecutiveErrors": 0,
     "etag": "W/\"fb0c5e36420ae4b1365ce1864262ced87048e5ce8bb8f6ee7bb1d73dc81d606c\"",
     "lastContentHash": "fc570472d2bc1393ff8512ae5d2c1b812f3c9895bf889b864d8eb7d2eef035f7",
-    "lastError": "http_503"
+    "lastError": null
   },
   {
     "slug": "cursor",
@@ -30,7 +30,7 @@
     "slug": "github-copilot",
     "status": "degraded",
     "lastSuccessAt": "2026-12-01T03:04:50.708Z",
-    "consecutiveErrors": 57,
+    "consecutiveErrors": 58,
     "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
     "lastContentHash": "a553fb7a6c45f62ebe3da7ecfb7b9822b707545c2f161c2138b8958492c4fa6c",
     "lastError": "host_not_allowed"
@@ -47,10 +47,10 @@
   {
     "slug": "workbuddy",
     "status": "healthy",
-    "lastSuccessAt": "2026-12-23T11:47:40.793Z",
+    "lastSuccessAt": "2026-12-25T06:54:49.907Z",
     "consecutiveErrors": 0,
-    "etag": "W/\"6b2b9186-351e4\"",
-    "lastContentHash": "0544a5b55b692c900c421c84a6a6916248941dab0e849100e52d9089a66fcdaa",
+    "etag": "W/\"6b2e0fc2-355ac\"",
+    "lastContentHash": "c63251757ad48da03005c6477a0ee8487c6f70bf0bdba2c3064eee85702b2c05",
     "lastError": null
   }
 ]
