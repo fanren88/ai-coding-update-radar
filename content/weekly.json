@@ -1,6 +1,44 @@
 [
   {
     "year": 2026,
+    "week": 53,
+    "generatedAt": "2026-12-28T08:15:23.681Z",
+    "introZh": "本周收录 7 条官方编程工具更新。",
+    "mustHandle": [],
+    "worthTrying": [],
+    "goodToKnow": [
+      {
+        "id": "workbuddy-65d587fe41036792-94b0cc00ea1bf1a7",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "claude-code-579cfeba8119527d-5dfad3c25d3db25d",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "claude-code-97f4500478caa7d5-3a01c0dbdefbccc2",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "workbuddy-5cb60922e23e9967-1987ee16d2837c73",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "claude-code-12c397f2fb135a1d-3636b53535aefdaf",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "claude-code-219d06fcb513de3d-57a79ce7189b5d5f",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      },
+      {
+        "id": "claude-code-57df6644b18728de-1e19e4f9e2dababd",
+        "reasonZh": "查看官方原文，根据自己的版本和使用场景决定是否升级。"
+      }
+    ]
+  },
+  {
+    "year": 2026,
     "week": 52,
     "generatedAt": "2026-12-21T07:20:02.586Z",
     "introZh": "本周收录 20 条官方编程工具更新。",
