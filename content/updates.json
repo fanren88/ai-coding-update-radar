@@ -1,5 +1,26 @@
 [
   {
+    "id": "workbuddy-00b7a2100c77344a-811eeac77889c6ae",
+    "releaseId": "workbuddy-00b7a2100c77344a",
+    "toolSlug": "workbuddy",
+    "toolName": "WorkBuddy",
+    "title": "WorkBuddy 5.14.2",
+    "what": "官方发布了「WorkBuddy 5.14.2」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 WorkBuddy 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "stable",
+    "version": "5.14.2",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "sourceUrl": "https://www.codebuddy.cn/docs/workbuddy/Changelog#_5-14-2-%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83-%F0%9F%9A%80-2026-12-29-%E7%81%B0%E5%BA%A6%E4%B8%AD",
+    "evidence": "新增发送与换行快捷键变更提示，首次使用时给出说明\n\n- 优化桌面 Buddy 快捷输入体验，并更新桌宠形象\n\n- 优化联网搜索与网页读取的响应速度\n\n- 优化表格处理能力与效率，支持直接操作本地表格文件并导出 JSON / CSV\n\n- 优化创建灵感页时 Buddy 应用列表的加载速度\n\n- 优化企业状态异常时的提示文案，避免被误解为个人账号不可用\n\n- 优化鸿蒙 PC 上灵感口令的剪贴板识别时机，减少不必要的系统访问提示\n\n- 优化发现页 Tab 选中样式，去除冗余的勾选图标\n\n- 修复 Windows 升级后浏览器能力激活失败、无法使用浏览器操作的问题\n\n- 修复企业未配置工作模式或在首页选择快捷入口后，会话初始化失败、模型不可用的问题\n\n- 修复模型列表更新后新模型消失或无法使用、进行中的会话发送失败的问题\n\n- 修复图片过大重试后会话卡住、无法停止也无法继续发送的问题\n\n- 修复携带 HTML 附件发起云端任务后提示附件未上传、无法预览的问题\n\n- 修复会话中「加载更多提问」一直处于加载中，以及短会话误显示提问目录的问题\n\n- 修复定时任务使用免费模型触发限频后提示异常且无法自动消失，以及云电脑模式下额度提示气泡偏移到窗口左上角的问题\n\n- 修复个人助理生成 PPT 失败，以及搜索大管家后跳转到错误助理的问题\n\n- 修复桌面 Buddy 发送消息后输入框未清空，以及 Win",
+    "generatedBy": "fallback",
+    "sourceTopics": []
+  },
+  {
     "id": "workbuddy-65d587fe41036792-94b0cc00ea1bf1a7",
     "releaseId": "workbuddy-65d587fe41036792",
     "toolSlug": "workbuddy",
