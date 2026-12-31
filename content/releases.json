@@ -1,5 +1,20 @@
 [
   {
+    "id": "gemini-cli-0737d751fb3a1c0c",
+    "sourceSlug": "gemini-cli",
+    "externalId": "504694712",
+    "version": "v0.76.0-nightly.20261230.g4b0312ccb",
+    "channel": "preview",
+    "publishedAt": "2026-12-31T00:15:33.000Z",
+    "collectedAt": "2026-12-31T01:17:45.542Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb",
+    "title": "Release v0.76.0-nightly.20261230.g4b0312ccb",
+    "body": "## What's Changed\n* fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30890\n* fix(core): harden local subagent execution and improve failure feedback by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30851\n* fix(sandbox): apply folder trust to project sandbox files and adjust launch defaults by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30917\n* fix(build): clear bundle/ before esbuild by @msuozzo in https://github.com/google-gemini/gemini-cli/pull/30978\n* ci(workflows): harden chained E2E workflow context validation, permissions, and fork gating by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30995\n* fix(core): prevent out-of-workspace shell file reads without confirmation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/31036\n* ci: migrate npm publishing workflow to OSS Exit Gate by @zarturod in https://github.com/google-gemini/gemini-cli/pull/31018\n* fix(core): prevent headless exit_plan_mode from escalating to YOLO by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/31123\n* fix(core): handle ANSI-C quoting and parsed substitutions in shell policy checks by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/31126\n\n## New Contributors\n* @msuozzo made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30978\n* @zarturod made their first contribution in https://github.com/google-gemini/gemini-cli/pull/31018\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261218.gd2cc59adf...v0.76.0-nightly.20261230.g4b0312ccb",
+    "sourceLanguage": "en",
+    "contentHash": "22706ceb70fcf35d776cc2e401684ba88aceb3ef1e4affc05fa732ef6e180b5c",
+    "sourceTopics": []
+  },
+  {
     "id": "workbuddy-00b7a2100c77344a",
     "sourceSlug": "workbuddy",
     "externalId": "2026-12-29:5.14.2",

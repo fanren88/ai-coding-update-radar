@@ -1,5 +1,26 @@
 [
   {
+    "id": "gemini-cli-0737d751fb3a1c0c-ff43a842ac321d46",
+    "releaseId": "gemini-cli-0737d751fb3a1c0c",
+    "toolSlug": "gemini-cli",
+    "toolName": "Gemini CLI",
+    "title": "Release v0.76.0-nightly.20261230.g4b0312ccb",
+    "what": "官方发布了「Release v0.76.0-nightly.20261230.g4b0312ccb」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Gemini CLI 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "preview",
+    "version": "v0.76.0-nightly.20261230.g4b0312ccb",
+    "publishedAt": "2026-12-31T00:15:33.000Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb",
+    "evidence": "## What's Changed\n* fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30890\n* fix(core): harden local subagent execution and improve failure feedback by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30851\n* fix(sandbox): apply folder trust to project sandbox files and adjust launch defaults by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30917\n* fix(build): clear bundle/ before esbuild by @msuozzo in https://github.com/google-gemini/gemini-cli/pull/30978\n* ci(wo",
+    "generatedBy": "fallback",
+    "sourceTopics": []
+  },
+  {
     "id": "workbuddy-00b7a2100c77344a-811eeac77889c6ae",
     "releaseId": "workbuddy-00b7a2100c77344a",
     "toolSlug": "workbuddy",
