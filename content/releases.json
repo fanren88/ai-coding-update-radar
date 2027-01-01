@@ -1,5 +1,20 @@
 [
   {
+    "id": "gemini-cli-3f3a3c4b748a6238",
+    "sourceSlug": "gemini-cli",
+    "externalId": "506032350",
+    "version": "v0.76.0-nightly.20270101.g4b0312ccb",
+    "channel": "preview",
+    "publishedAt": "2027-01-01T01:59:53.000Z",
+    "collectedAt": "2027-01-01T07:34:29.290Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb",
+    "title": "Release v0.76.0-nightly.20270101.g4b0312ccb",
+    "body": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261230.g4b0312ccb...v0.76.0-nightly.20270101.g4b0312ccb",
+    "sourceLanguage": "en",
+    "contentHash": "333a47035f632bf850138f2ba8599854951f2617b7881b92117ae831dabf42f5",
+    "sourceTopics": []
+  },
+  {
     "id": "gemini-cli-0737d751fb3a1c0c",
     "sourceSlug": "gemini-cli",
     "externalId": "504694712",
