@@ -1,5 +1,26 @@
 [
   {
+    "id": "gemini-cli-7be651629ff10269-d53cc2a9c0b56fd0",
+    "releaseId": "gemini-cli-7be651629ff10269",
+    "toolSlug": "gemini-cli",
+    "toolName": "Gemini CLI",
+    "title": "Release v0.76.0-nightly.20270102.g4b0312ccb",
+    "what": "官方发布了「Release v0.76.0-nightly.20270102.g4b0312ccb」。当前条目直接来自官方更新日志，尚未进行 AI 中文拆分。",
+    "who": "正在使用 Gemini CLI 的开发者",
+    "action": "查看官方原文，根据自己的版本和使用场景决定是否升级。",
+    "steps": [],
+    "category": "other",
+    "scope": "all",
+    "importance": "good_to_know",
+    "channel": "preview",
+    "version": "v0.76.0-nightly.20270102.g4b0312ccb",
+    "publishedAt": "2027-01-02T01:34:34.000Z",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270102.g4b0312ccb",
+    "evidence": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20270101.g4b0312ccb...v0.76.0-nightly.20270102.g4b0312ccb",
+    "generatedBy": "fallback",
+    "sourceTopics": []
+  },
+  {
     "id": "gemini-cli-3f3a3c4b748a6238-3ade141a8dc44437",
     "releaseId": "gemini-cli-3f3a3c4b748a6238",
     "toolSlug": "gemini-cli",
